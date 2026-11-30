@@ -300,6 +300,69 @@
 | order-audit | vendor/OrcaSlicer/src/libslic3r/clonable_ptr.hpp:154 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
 | order-audit | vendor/OrcaSlicer/src/libslic3r/libslic3r.h:274 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
 | order-audit | vendor/OrcaSlicer/src/libslic3r/utils.cpp:1815 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-aabbtreeindirect/src/aabb_tree_indirect.rs:1112 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-aabbtreeindirect/src/aabb_tree_indirect.rs:1227 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-aabbtreeindirect/src/aabb_tree_indirect.rs:47 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-aabbtreeindirect/src/aabb_tree_indirect.rs:49 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-aabbtreelines/src/aabb_tree_lines.rs:535 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-arachne-utils/src/polygons_point_index.rs:53 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-arachne-utils/src/sparse_grid.rs:102 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-arachne-utils/src/sparse_grid.rs:159 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-arachne-utils/src/sparse_grid.rs:185 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-arachne-utils/src/sparse_grid.rs:40 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-arachne-utils/src/sparse_grid.rs:55 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-arachne-utils/src/sparse_grid.rs:81 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-arachne-utils/src/sparse_line_grid.rs:90 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-arachne-utils/src/sparse_point_grid.rs:65 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-boundingbox/src/bounding_box.rs:1055 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-clonable-ptr/src/clonable_ptr.rs:178 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-config/src/config.rs:6881 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-config/src/config.rs:7900 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-config/src/config.rs:7991 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-config/src/config.rs:8112 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-config/src/config.rs:8603 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-config/src/config.rs:9392 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-execution/src/execution.rs:10 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-execution/src/execution_tbb.rs:100 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-execution/src/execution_tbb.rs:13 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-execution/src/execution_tbb.rs:62 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-execution/src/execution_tbb.rs:65 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-filamentmixermodel/src/filament_mixer_model.rs:22 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-filamentmixermodel/src/filament_mixer_model.rs:841 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-geometry/src/geometry.rs:493 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-geometry/src/geometry.rs:584 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-geometry/src/geometry.rs:588 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-int128/src/int128.rs:41 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-line/src/line.rs:472 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-line/src/line.rs:532 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-line/src/line.rs:547 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-line/src/line.rs:726 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-line/src/line.rs:84 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-line/src/line.rs:95 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-multipoint/src/multi_point.rs:593 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-objectid/src/object_id.rs:39 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-point/src/point.rs:1380 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-point/src/point.rs:1390 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-point/src/point.rs:1392 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-point/src/point.rs:485 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-utils/src/utils.rs:1395 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-utils/src/utils.rs:2490 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-utils/src/utils.rs:2664 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| fidelity-marker | crates/slic3r-utils/src/utils.rs:2722 | the gate table in docs/ORACLE.md (R3) | n/a | n/a | n/a |
+| oracle-parity | configuration: base-fff, fixture: frog_legs.stl, artifact: gcode | none | n/a | n/a | n/a |
+| oracle-parity | configuration: base-fff, fixture: frog_legs.stl, artifact: settings-json | none | n/a | n/a | n/a |
+| oracle-parity | configuration: base-fff, fixture: frog_legs.stl, artifact: statistics-json | none | n/a | n/a | n/a |
+| oracle-parity | configuration: fuzzy-skin, fixture: frog_legs.stl, artifact: gcode | none | n/a | n/a | n/a |
+| oracle-parity | configuration: fuzzy-skin, fixture: frog_legs.stl, artifact: settings-json | none | n/a | n/a | n/a |
+| oracle-parity | configuration: fuzzy-skin, fixture: frog_legs.stl, artifact: statistics-json | none | n/a | n/a | n/a |
+| oracle-parity | configuration: tree-support, fixture: frog_legs.stl, artifact: gcode | none | n/a | n/a | n/a |
+| oracle-parity | configuration: tree-support, fixture: frog_legs.stl, artifact: settings-json | none | n/a | n/a | n/a |
+| oracle-parity | configuration: tree-support, fixture: frog_legs.stl, artifact: statistics-json | none | n/a | n/a | n/a |
+| oracle-parity | configuration: wipe-tower-multi-filament, fixture: frog_legs.stl, artifact: gcode | none | n/a | n/a | n/a |
+| oracle-parity | configuration: wipe-tower-multi-filament, fixture: frog_legs.stl, artifact: settings-json | none | n/a | n/a | n/a |
+| oracle-parity | configuration: wipe-tower-multi-filament, fixture: frog_legs.stl, artifact: statistics-json | none | n/a | n/a | n/a |
+| determinism | configuration: fuzzy-skin, fixture: frog_legs.stl, artifact: gcode | none | fuzzy-skin | frog_legs.stl | gcode |
+| determinism | configuration: fuzzy-skin, fixture: frog_legs.stl, artifact: statistics-json | none | fuzzy-skin | frog_legs.stl | statistics-json |
 
 ## Sources
 
@@ -308,6 +371,6 @@ Every row above comes from exactly one of these four sources; a source that was 
 | source | present | rows contributed |
 | --- | --- | --- |
 | source: order-audit | yes | 300 |
-| source: fidelity-marker | yes | 0 |
-| source: oracle-parity | no | 0 |
-| source: determinism | no | 0 |
+| source: fidelity-marker | yes | 49 |
+| source: oracle-parity | yes | 12 |
+| source: determinism | yes | 2 |
